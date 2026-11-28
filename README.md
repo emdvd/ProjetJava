@@ -1,8 +1,34 @@
 # ProjetJava
 
-Exercice de dépôt et de correction d'un projet sur GitHub, avec un petit projet Java comme support.
+Auteur : Emma David — EPF, 2A
 
-Auteur : Emma David — EPF, 2e année
+
+## Contexte
+
+J'ai utilisé un petit programme Java comme support pour ce TP afin d'apprendre à suivre les modifications d'un projet avec Git et GitHub.
+
+
+## Objectifs
+
+Créer un dépôt GitHub et le cloner sur mon ordinateur.
+
+Enregistrer les différentes étapes du travail avec des commits.
+
+Envoyer mes modifications avec git push et récupérer celles du dépôt avec git pull.
+
+
+## Fonctionnalités réalisées
+
+Le programme permet de créer des objets Personne, de modifier leur nom, leur prénom et leur âge, de les présenter et de vérifier s'ils sont majeurs. La classe Main contient plusieurs exemples pour tester ces méthodes, notamment le passage de 16 à 18 ans et le cas d'un âge négatif.
+
+## Technologies utilisées
+
+Java et le JDK pour le programme et sa compilation.
+
+Git pour le suivi des versions.
+
+GitHub pour héberger le dépôt et consulter son historique.
+
 
 ## Structure
 
